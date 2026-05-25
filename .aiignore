@@ -1,0 +1,60 @@
+#==== DO NOT MODIFY - START ====
+# Secrets & credentials
+.env
+.env.*
+**/*.env
+**/*.secret*
+**/secrets/**
+**/private/**
+**/keystore/**
+**/*.pem
+**/*.key
+**/*.p12
+**/*.jks
+**/*.crt
+**/*credentials*.json
+**/*serviceAccount*.json
+**/*apikey*.*
+
+# Personal / regulated data & logs
+**/prod-data/**
+**/backups/**
+**/exports/**
+**/*password*.*
+**/*token*.*
+**/*.har
+**/*.pcap
+
+# Vendor, build, and noisy artifacts
+.git/**
+.idea/**
+.vscode/**
+.mvn/**
+**/.mvn/**
+**/.gradle/**
+**/target/**
+**/build/**
+**/out/**
+**/node_modules/**
+**/*.zip
+**/*.tar*
+**/*.jar
+**/*.war
+**/*.ear
+**/*.class
+
+# Ops & infra (restricted)
+infra/**
+**/.terraform/**
+**/*.tf*
+**/k8s/**
+**/*helm*/**
+**/docker/**
+**/Jenkinsfile
+
+# Large media (unless explicitly attached)
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.mp4
+#==== DO NOT MODIFY - END ====

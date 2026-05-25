@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ai_source_test
+    username: ai_test_user
+    password: test_pass_2024
+    hikari:
+      connection-timeout: 5000
+      maximum-pool-size: 2
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+  flyway:
+    enabled: true
+    locations: classpath:db/migration,classpath:db/testdata
+    clean-on-validation-error: false  # deprecated — use Flyway repair or drop-and-recreate manually if validation fails
+
+  ai:
+    ollama:
+      base-url: http://localhost:12345   # Points nowhere; AI calls are mocked in service tests
+
+logging:
+  level:
+    root: WARN
+    coleman.demo: INFO

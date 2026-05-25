@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn --version)",
+      "Bash(mvn test *)",
+      "Bash(mvn dependency:get -Dartifact=com.pgvector:pgvector:0.1.6 -q)",
+      "Bash(jar tf *)",
+      "Bash(mvn verify *)",
+      "Bash(npm --version)",
+      "Bash(npm test *)",
+      "Bash(curl -s http://localhost:11434/api/tags)",
+      "Bash(./mvnw spring-boot:run -Dspring-boot.run.profiles=dev)",
+      "Bash(echo \"Backend PID: $!\")",
+      "Bash(curl -s http://localhost:8080/actuator/health)"
+    ]
+  }
+}

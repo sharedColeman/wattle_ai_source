@@ -1,0 +1,75 @@
+:root {
+  --bs-body-bg: #1a1d21;
+  --bs-body-color: #e9ecef;
+  --bs-card-bg: #212529;
+  --bs-card-border-color: #343a40;
+  --bs-table-bg: transparent;
+  --bs-table-striped-bg: rgba(255, 255, 255, 0.03);
+  --bs-table-hover-bg: rgba(255, 255, 255, 0.06);
+  --bs-border-color: #343a40;
+  --bs-secondary-bg: #2c3034;
+  --bs-tertiary-bg: #1a1d21;
+}
+
+body {
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+}
+
+.navbar {
+  background: #212529 !important;
+  border-bottom: 1px solid #343a40;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #e9ecef !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #0d6efd !important;
+}
+
+.card {
+  background-color: var(--bs-card-bg);
+  border-color: var(--bs-card-border-color);
+}
+
+.card-header {
+  background-color: #2c3034;
+  border-bottom-color: #343a40;
+}
+
+.table {
+  color: var(--bs-body-color);
+}
+
+.modal-content {
+  background-color: #212529;
+  border-color: #343a40;
+}
+
+.modal-header,
+.modal-footer {
+  border-color: #343a40;
+}
+
+.form-control,
+.form-select {
+  background-color: #2c3034;
+  border-color: #495057;
+  color: #e9ecef;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #2c3034;
+  border-color: #0d6efd;
+  color: #e9ecef;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.form-control::placeholder {
+  color: #6c757d;
+}

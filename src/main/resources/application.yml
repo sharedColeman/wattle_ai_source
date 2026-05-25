@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: ai-source-retrieval
+  jpa:
+    hibernate:
+      ddl-auto: validate   # Flyway owns the schema; Hibernate only validates
+    open-in-view: false    # Avoid lazy-load anti-pattern
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: always
+
+springdoc:
+  swagger-ui:
+    path: /api/swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+app:
+  ingestion:
+    content-max-chars: 8000    # Truncation gate before AI call (~2k tokens for gpt-4o-mini)
+    min-content-chars: 200     # Minimum chars from Jsoup before triggering Playwright fallback
+    max-retries: 2             # Simple retry count for AI calls
+    retry-delay-ms: 1000       # Delay between retries

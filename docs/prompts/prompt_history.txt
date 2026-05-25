@@ -1,0 +1,22 @@
+using your CLAUDE.md guidelines and docs\plans\1_source_retrieval_basic_setup_plan.md to develop a detailed implementation plan. Record the plan in docs\plans\2_detailed_plan.md
+
+Run a review of docs\2_detailed_plan.md.  As a principle developer look for implementation flaws, holes, missing decisions, security issues (releavant to a local project),
+  major performance flaws etc.  principle should be KISS as this is a personal project and doesnt need to scale. Ask clarifying questions as required.  Also switch to using
+  Github AI as the sprin ai model instead of claude. Use your review and the user answers to created a revised plan in docs\detailed_plan_reviewed.md
+
+start phase 1, remember to implement Test Driven design and verify all progress against those tests.
+
+I have discovered github doesnt allow AI API access, so you need to update the implementation plan to use ollama local model instead
+
+can you added a document in docs called AI_CONFIG.md which includes detailed set up instructions for getting the relevant local models set up in a ollama docker container and
+  setting up the relevant environmental variables
+
+ update doco and memory that database create and user scripts have been run and local models are up and running
+
+ clear context, then reload plan from claude.md and relevant referenced doco including docs\plans\3_detailed_plan_review.md and proceed with phase X
+
+ Acting as a principle developer, review the entire code base and provide feedback on any areas that need improvement.
+ Look for stubs, incomplete implementation, missing or unclear documentation (including inline comments), security holes (local project),
+ out of date libs, poor code quality, broken or missing tests (aim for 95% test coverage for front and back end, unit and it), obtuse or overly complex code (use KISS principle).
+ Create a plan to adress all identified issues and implement them.  Plan should include a detailed description of the changes and the reasoning behind them.
+ Record it in docs\plans\4_plan_to_address_issues.md
